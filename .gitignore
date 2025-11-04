@@ -1,0 +1,14 @@
+# Cache directories
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+
+# Data directories
+data/
+
+# Virtual environment
+venv/
+
+# launch.json
+.vscode/launch.json

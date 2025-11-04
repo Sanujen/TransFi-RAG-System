@@ -1,0 +1,12 @@
+aiohttp
+beautifulsoup4
+lxml
+tqdm
+sentence-transformers
+faiss-cpu
+numpy
+transformers
+torch
+fastapi
+uvicorn
+httpx
